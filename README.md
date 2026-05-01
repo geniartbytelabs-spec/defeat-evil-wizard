@@ -32,8 +32,17 @@ Open the project folder in VS Code and run:
 ```bash
 python3 evil_wizard.py
 
-Technologies Used
+## Technologies Used
 - Python
 - Object-Oriented Programming
 - Random module
 - Command-line user input# defeat-evil-wizard
+
+## Features
+
+- Turn-based battle system
+- Multiple character classes
+- Unique abilities per class
+- Randomized damage system
+- Health regeneration (Wizard)
+- Win/Loss conditions
